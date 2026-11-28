@@ -74,8 +74,8 @@ var U = {
 		// Get the event target:
 		var target = e.target || e.srcElement;
         console.log('parent', target.parent);
-		// target.previousSibling.lastChild.style.visibility = 'visible';
-        target.parentElement.lastElementChild.style.display = 'block';
+		target.parentElement.querySelector('.tooltip').style.visibility = 'visible';
+        // target.parentElement.lastElementChild.style.display = 'block';
 
 	}, // End of showTooltip() function.
 
@@ -87,10 +87,8 @@ var U = {
 
 		// Get the event target:
 		var target = e.target || e.srcElement;
-        console.log('target', target);
-        console.log('parent', target.parentElement);
-		// target.previousSibling.lastChild.style.visibility = 'hidden';
-        target.parentElement.lastElementChild.style.display = 'none';
+		 target.parentElement.querySelector('.tooltip').style.visibility = 'hidden';
+        //target.parentElement.lastElementChild.style.display = 'none';
 
 	} // End of hideTooltip() function.
 

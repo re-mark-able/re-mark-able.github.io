@@ -27,28 +27,31 @@
                 <div class="form-group">
                     <label for="firstName">First name</label>
                     <input class="register-field" type="text" name="firstName" id="firstName" >
+                    <span class="tooltip" id="firstNameTooltip">Required.</span>
                     
                 </div>
                 <div class="form-group">
                     <label for="lastName">Last name</label>
                     <input class="register-field" type="text" name="lastName" id="lastName" >
+                    <span class="tooltip" id="lastNameTooltip">Required.</span>
                     
                 </div>
                 <div class="form-group">
                     <label for="email">Email address</label>
                     <input class="register-field" type="email" name="email" id="email" title="Please enter a valid email address" >
+                    <span class="tooltip" id="emailTooltip">Required.</span>
                     
                 </div>
                 <div class="form-group">
                     <label for="password">Password</label>
                     <input class="register-field" type="password" name="password" id="password" title="Minimum 8 characters and contain at least one uppercase letter, one lowercase letter, and one number" >
-                    <span class="tooltip error" id="passwordTooltip">Password must be at least 8 characters long and contain at least one uppercase letter, one lowercase letter, and one number.</span>
+                    <span class="tooltip" id="passwordTooltip">Password must be at least 8 characters long and contain at least one uppercase letter, one lowercase letter, and one number.</span>
                     
                 </div>
                 <div class="form-group">
                     <label for="confirmPassword">Confirm password</label>
                     <input class="register-field" type="password" name="confirmPassword" id="confirmPassword" title="Passwords must match" >
-                    
+                    <span class="tooltip" id="confirmPasswordTooltip">Must match password.</span>
                 </div>
                 
                 <div class="form-group">

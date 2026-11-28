@@ -175,13 +175,21 @@ a:not(.header-link):hover {
     justify-content: space-between;
 }
 
-
-span.error {
+.error {
     color: #e53e3e !important; 
     font-size: 12px; 
-    
 }
 /* FORMS */
+.with-error > input {
+  border: 1px solid #ff0000 !important;
+}
+.tooltip {
+  visibility: hidden;
+  position: absolute;
+  width: 50%;
+  color: #ff0000 !important;
+  font-size: 0.75em !important;
+}
 .btn {
     display: inline-block;
     font-weight: 400;
