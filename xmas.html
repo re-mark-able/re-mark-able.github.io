@@ -74,7 +74,7 @@ var x = setInterval(function() {
   var distance = Math.abs(countDownDate.getTime() - now.getTime());
  //var pays= Math.floor(distance / (1000 * 60 * 60 * 24 * 7) / 2);
 
-let pDays = 1 + Math.round((countDownDate - now)/(24*3600*1000));
+let pDays = 1 + Math.floor((countDownDate - now)/(24*3600*1000));
 let pSum = function(a,b) {
 return a + Math.floor( (pDays + (now.getDate()+6-b) % 7) /7)};
 let pDayDays = [4];
